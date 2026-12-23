@@ -1,4 +1,4 @@
-"""Streamlit viewer + live-inference demo for the GenAI A1 coursework.
+"""Streamlit viewer + live-inference demo for the chest X-ray and English-Urdu models.
 
 This app only reads finished artifacts under `results/` and `runs/` and
 loads the two trained checkpoints for live inference. It does not retrain,
@@ -360,7 +360,7 @@ def render_q2():
 # Main
 # --------------------------------------------------------------------------
 
-st.title("GenAI A1 — Coursework Viewer")
+st.title("Chest X-ray Classification and English-Urdu Translation Demo")
 
 tab1, tab2 = st.tabs(["Q1: Chest X-ray CNN", "Q2: English→Urdu NMT"])
 with tab1:

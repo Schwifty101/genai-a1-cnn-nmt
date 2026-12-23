@@ -2,7 +2,7 @@
 
 ## 1. What this is
 
-This repository implements two independent deep-learning studies for the GenAI Assignment 1 coursework: **Q1**, a custom convolutional neural network (`PneumoNet`) that classifies chest X-rays into `COVID19` / `NORMAL` / `PNEUMONIA` and is benchmarked against fine-tuned and frozen VGG16 and ResNet50 baselines, and **Q2**, a vanilla RNN (GRU) encoder–decoder that translates English sentences into Urdu. The full written report, with methodology, results, and error analysis for both studies, is at [`report/main.pdf`](report/main.pdf).
+This repository implements two independent deep-learning studies: **Q1**, a custom convolutional neural network (`PneumoNet`) that classifies chest X-rays into `COVID19` / `NORMAL` / `PNEUMONIA` and is benchmarked against fine-tuned and frozen VGG16 and ResNet50 baselines, and **Q2**, a vanilla RNN (GRU) encoder–decoder that translates English sentences into Urdu. The full written report, with methodology, results, and error analysis for both studies, is at [`report/main.pdf`](report/main.pdf).
 
 ## 2. The seed: 42
 
