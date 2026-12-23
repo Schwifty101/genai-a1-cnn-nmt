@@ -1,4 +1,4 @@
-# GenAI A1 — Chest X-Ray Classification & English→Urdu Translation
+# Chest X-Ray Classification & English→Urdu Translation
 
 ## 1. What this is
 
@@ -132,7 +132,7 @@ Results land in [`results/q1_gridsearch.csv`](results/q1_gridsearch.csv) (all 30
 uv run streamlit run app.py
 ```
 
-The app shows the assignment's required outputs for both studies (grid-search results, hyperparameter table, comparison table, data-volume curves, training curves, error analysis) alongside **live inference**: upload a chest X-ray to classify it with the trained `PneumoNet`, or type an English sentence to translate it with the trained Q2 RNN.
+The app shows the outputs for both studies (grid-search results, hyperparameter table, comparison table, data-volume curves, training curves, error analysis) alongside **live inference**: upload a chest X-ray to classify it with the trained `PneumoNet`, or type an English sentence to translate it with the trained Q2 RNN.
 
 ## 9. Repository map
 
@@ -158,7 +158,7 @@ uv run pytest tests/
 
 ## 11. Known limitations
 
-- The Q2 corpus is 9,103 pairs of predominantly Biblical, King-James-register English, not the ~24k general-domain corpus the assignment describes. BLEU here is not comparable to published general-domain NMT results.
+- The Q2 corpus is 9,103 pairs of predominantly Biblical, King-James-register English, not the ~24k general-domain corpus originally specified. BLEU here is not comparable to published general-domain NMT results.
 - The L2 range searched (`{0, 1e-5, 1e-4}`) is below float32 resolution at `lr=1e-4`, so L2 regularization had no measurable effect in this search. See the report's Section IV for the supplementary sweep that confirms this.
 - The grid search is staged (coordinate descent), not exhaustive — see Section 7 above.
 - Vanilla-RNN translation quality degrades sharply with sentence length (BLEU 8.94 at 6–10 source tokens, down to 1.75 at 16+ tokens), which is the expected consequence of the architecture's fixed-context-vector bottleneck.

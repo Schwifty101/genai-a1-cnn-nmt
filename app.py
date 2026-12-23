@@ -32,7 +32,7 @@ RUNS = ROOT / "runs"
 
 DEVICE = torch.device("cpu")
 
-st.set_page_config(page_title="GenAI A1 — Q1/Q2 Viewer", layout="wide")
+st.set_page_config(page_title="Chest X-ray + English-Urdu Demo", layout="wide")
 
 
 # --------------------------------------------------------------------------
